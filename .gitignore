@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 .env
 .ipynb_checkpoints/
+build/
+out/
+*.class
+*.o
+*.exe
+.DS_Store
+__pycache__/
