@@ -22,3 +22,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+"""
+Explanation:
+The value stored in `ch` is the input that the conditions or loops work on.
+The helper checks characters against `a`, `e`, `i`, `o`, and `u`, so the main loop only needs to use that true/false result.
+The if/else checks test the important cases in order: `Character.isLetter(ch)`, `isVowel(ch)`.
+Only the branch whose condition becomes true prints its message.
+"""
